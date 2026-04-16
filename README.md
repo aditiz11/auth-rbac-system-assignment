@@ -61,3 +61,13 @@ npm start
 
 http://localhost:8080/swagger-ui/index.html
 
+## ScrennShots
+
+<img width="1920" height="1020" alt="Screenshot 2026-04-16 200059" src="https://github.com/user-attachments/assets/2543a2eb-cb37-4b41-8026-6759044aac0b" />
+
+<img width="1920" height="1020" alt="Screenshot 2026-04-16 200111" src="https://github.com/user-attachments/assets/1aea68ec-0d86-44de-976e-457628e9f7ae" />
+
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/b3b66d32-655a-423a-a619-149ec0368ad8" />
+
+
+
