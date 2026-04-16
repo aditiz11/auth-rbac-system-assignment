@@ -1,0 +1,14 @@
+# Java
+target/
+*.log
+
+# Node
+node_modules/
+build/
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
